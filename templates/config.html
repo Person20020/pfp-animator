@@ -1,0 +1,30 @@
+{% extends "base.html" %}
+
+{% block title %}Configuration{% endblock %}
+
+{% block content %}
+
+<h1>Configuration</h1>
+
+<p>Configure your PFP Animator settings here.</p>
+
+<!-- Select theme -->
+<label for="pfp-theme-options">Select Theme:</label>
+<form>
+    <input type="radio" id="fall" name="pfp-theme" value="fall" checked>
+    <label for="fall">Fall</label><br>
+    <input type="radio" id="halloween" name="pfp-theme" value="halloween">
+    <label for="halloween">Halloween</label><br>
+</form>
+
+
+<select name="pfp-theme" id="pfp-theme">
+    <option value="fall">Fall</option>
+    <option value="halloween">Halloween</option>
+</select>
+
+<!-- Upload your profile picture -->
+
+
+
+{% endblock %}

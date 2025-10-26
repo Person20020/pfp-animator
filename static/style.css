@@ -1,0 +1,155 @@
+:root {
+    /* Color palette */
+    --color-1: #3C1518; /* Dark Red */
+    --color-2: #69140E; /* Deep Red */
+    --color-3: #A44200; /* Orange */
+    --color-4: #D58936; /* Light Orange */
+    --color-5: #F2F3AE; /* Light Yellow */
+
+    /* Border radius */
+    --container-border-radius: 12px;
+    --button-border-radius: 6px;
+
+}
+
+body {
+    font-family: "Google Sans Code", monospace;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    background-color: var(--color-3);
+    color: var(--color-1);
+}
+
+main {
+    flex-grow: 1;
+    padding: 24px 36px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+
+.example-pfp {
+    background-color: var(--color-4);
+    border: 1px solid var(--color-5);
+    border-radius: 8px;
+    padding: 16px;
+    margin: 16px;
+    width: fit-content;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.example-pfp img {
+    width: 128px;
+    height: 128px;
+    border-radius: 12px;
+    border: 3px solid var(--color-5);
+    margin-bottom: 8px;
+}
+
+
+.themes-section {
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.themes-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 16px;
+    margin: 16px;
+}
+.theme-card {
+    background-color: var(--color-4);
+    border: 1px solid var(--color-5);
+    border-radius: 8px;
+    padding: 16px;
+    margin: 16px;
+    width: fit-content;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.theme-img {
+    width: 128px;
+    height: 128px;
+}
+.theme-label {
+    font-weight: bold;
+}
+
+
+
+h1 {
+    text-align: center;
+}
+
+
+/* Login Page Styles */
+.login-permissions-container {
+    background-color: var(--color-4);
+    border: 2px solid var(--color-1);
+    border-radius: var(--container-border-radius);
+    padding: 24px;
+    max-width: 400px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.sign-in-with-slack-button {
+    display: inline-block;
+    background-color: #007A5A; /* Slack Green */
+    color: #FFFFFF;
+    padding: 12px 24px;
+    border-radius: var(--button-border-radius);
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: bold;
+    margin: 16px;
+}
+
+/* Header and Footer Styles */
+header {
+    background-color: #D58936;
+    color: #f2f3ae;
+    padding: 16px;
+}
+
+header nav a {
+    color: var(--color-1);
+    text-decoration: none;
+    padding: 4px 8px;
+    background-color: var(--color-5);
+    border-radius: var(--button-border-radius);
+    font-size: 24px;
+}
+header nav a:hover {
+    background-color: var(--color-3);
+    color: var(--color-5);
+}
+
+
+footer {
+    background-color: var(--color-4);
+    color: var(--color-5);
+    text-align: center;
+    padding: 8px;
+}
+
+footer a {
+    color: var(--color-1);
+    text-decoration: none;
+}
+footer a:hover {
+    text-decoration: underline;
+    color: var(--color-3);
+}

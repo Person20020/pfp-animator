@@ -1,0 +1,29 @@
+{% extends "base.html" %}
+
+{% block title %}Login{% endblock %}
+
+{% block content %}
+
+<h1>Login</h1>
+<h2 style="text-align: center;">
+    Please log in with your Slack account.
+</h2>
+<div class="login-permissions-container">
+    <p>
+        This will grant the following permissions over your account:
+    </p>
+    <ul>
+        <li>Update your profile picture</li>
+    </ul>
+    
+    <p>
+        This will grant access to the following information:
+    </p>
+    <ul>
+        <li>Your basic Slack profile information (name, email, profile picture)</li>
+    </ul>
+</div>
+
+<a href="{{ slack_oauth_url }}" class="sign-in-with-slack-button">Sign in With Slack</a>
+
+{% endblock %}

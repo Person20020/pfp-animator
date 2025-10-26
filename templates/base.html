@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>PFP Animator | {% block title %}{% endblock %}</title>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+        <meta name="description" content="Create animated Slack profile pictures.">
+        <meta name="keywords" content="Slack, profile picture, pfp, animated, gif, avatar">
+        <link rel="icon" type="image/png" href="{{ url_for('static', filename='images/favicon.png') }}">
+    </head>
+    <body>
+        {% include "header.html" %}
+
+        <main>
+            {% block content %}{% endblock %}
+        </main>
+
+        {% include "footer.html" %}
+    </body>
+</html>
